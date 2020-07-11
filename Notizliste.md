@@ -1,7 +1,7 @@
 - Minimaler Realismus (Welt & Quirk & Supporter Items) 
 - Fertigkeit = Quirk für nicht spezifische Mächte 
 - Fertigkeiten werden mit Fertigkeit-AP gesteigert. 
-- Fähigkeiten Nutzung über Mächte.Steigerung mindert kosten und werden mit Mächte-AP gesteigert. ( Steigerungsfaktoren A,B,C,D,E,F,G,S ?) 
+- Fähigkeiten Nutzung über Mächte.Steigerung mindert kosten und werden mit Mächte-AP gesteigert.  ( Steigerungsfaktoren A,B,C,D,E,F,G,S ?) 
 - Quirks können breit gefächert werden. 
 - Elemente kontern sich nicht. 
--
+- 
