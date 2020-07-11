@@ -1,4 +1,4 @@
-#Festgesetzt:
+### Festgesetzt:
 
 - [ ] Minimaler Realismus (Welt & Quirk & Supporter Items) 
 - [ ] Fertigkeit = Quirk für nicht spezifische Mächte 
@@ -8,7 +8,7 @@
 - [ ] Quirks können breit gefächert werden. 
 - [ ] Elemente kontern sich nicht.
 
-#Ideen:
+### Ideen:
 
 - Beispielidee
   - Beispielkommentar
