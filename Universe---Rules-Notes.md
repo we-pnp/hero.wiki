@@ -21,7 +21,7 @@
 
 
 
-Uniformen in der Schule
+                                                           **  Uniformen in der Schule**
 
 ![Image of Yaktocat](https://i.pinimg.com/originals/ca/54/42/ca544299eca48281fc11b4a0ceb4f126.jpg)
 
