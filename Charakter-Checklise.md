@@ -1,0 +1,12 @@
+Hier wird alles festgehalten was ihr bei eurem Charakter beachten müsst.
+
+- Macht euch Gedanken darüber wann ihr eure Quirk entwickelt habt und wie ihr sie entdeckt habt.
+NOTE: Es kann auch sein, dass ihr sie noch nicht entdeckt habt und das noch Zeit braucht, oder es eine Quirk ist die man gar nicht auf zufälligem Wege 
+      herausfinden kann.
+
+- Ihr müsst kein Japaner sein und könnt auch einen Austausch-Schüler, oder jemanden dessen Eltern eine unterschiedlichen Nation haben, spielen.
+
+- Kostüm könnt ihr frei gestalten. (Nur während der Schulzeit wird die Schuluniform getragen und während z.B Training euer Hero Outfit.
+
+- 
+
