@@ -16,3 +16,13 @@
 
 
  *Bei der Benennung und Feststellung der Quirk ist es möglich das Quirks falsch interpretiert werden und später nochmal nach korrigiert werden können.
+
+
+
+
+
+Uniformen in der Schule
+
+![Image of Yaktocat](https://i.pinimg.com/originals/ca/54/42/ca544299eca48281fc11b4a0ceb4f126.jpg)
+
+![Image of Yaktocat](https://66.media.tumblr.com/03ff6dbf707995541382b69969ce0236/8ee31d9a2297e9cb-16/s1280x1920/c5e126e832587224b67ab65018ae8a662c203b7c.png)
