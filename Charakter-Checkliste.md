@@ -8,5 +8,5 @@ NOTE: Es kann auch sein, dass ihr sie noch nicht entdeckt habt und das noch Zeit
 
 - Kostüm könnt ihr frei gestalten. (Nur während der Schulzeit wird die Schuluniform getragen und während z.B Training euer Hero Outfit.
 
-- 
+- Welche Motivation hat dein Charakter Hero zu werden?
 
