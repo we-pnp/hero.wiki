@@ -10,3 +10,6 @@ NOTE: Es kann auch sein, dass ihr sie noch nicht entdeckt habt und das noch Zeit
 
 - Welche Motivation hat dein Charakter Hero zu werden?
 
+- Macht euch auch bitte Gedanken darüber, inwiefern sich euer Charakter mit den Medien auseinander gesetzt hat _(Fernsehen/Internet/Zeitungen/Radio/andere 
+  _Öffentlich zugängliche Nachrichten etc.)_
+
