@@ -9,7 +9,7 @@
 - [ ] Elemente kontern sich nicht.
 - [ ] Quirk-Fähigkeiten  können auf einem bestimmtem Level einen Talentzusatz erhalten.
 - [ ] Verteidigungen können mit Quirk-Fähigkeiten durchgeführt werden.
-- [ ] Es können Fluuhff Charakteristika für seinen Helden gewählt werden.
+- [ ] Es können Fluff Charakteristika für seinen Helden gewählt werden.
 
 ### Ideen:
 
