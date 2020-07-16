@@ -10,6 +10,10 @@ NOTE: Es kann auch sein, dass ihr sie noch nicht entdeckt habt und das noch Zeit
 
 - Welche Motivation hat dein Charakter Hero zu werden?
 
-- Macht euch auch bitte Gedanken darüber, inwiefern sich euer Charakter mit den Medien auseinander gesetzt hat _(Fernsehen/Internet/Zeitungen/Radio/andere 
-  Öffentlich zugängliche Nachrichten etc.)_
+- Macht euch auch bitte Gedanken darüber, inwiefern sich euer Charakter mit den Medien auseinander gesetzt hat 
+  _(Fernsehen/Internet/Zeitungen/Radio/andere Öffentlich zugängliche Nachrichten etc.)_
+
+- Kennt man euch schon durch irgendwas? Habt ihr viele Freunde oder eher nicht?
+
+- Was haben die Eltern für Quirks. Arbeiten sie irgendwo? Sind die bekannt? 
 
