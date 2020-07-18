@@ -23,21 +23,19 @@
   - erste Seite für Werte
   - zweite Seite mit allgemeinen persönlichen Daten
   - weitere Seiten für weitere Daten / Charakterhintergrund
-- Sollte der Charakterbogen eine Inventar-Liste besitzen? Sollte die Helden-Ausrüstung dort aufgeführt und die Funktion der Items charakterindividuell beschrieben sein?
+- Sollte der Charakterbogen eine Inventar-Liste besitzen? Sollte die Helden-Ausrüstung dort aufgeführt und die Funktion der Items beschrieben sein?
   - Inventarliste als Zusatz ab zweiter Seite, Informationen über Funktionen nur bei Bedarf in Stichpunkten
-- Welche menschlichen Talente (Stärke, Wahrnehmung, Gesellschaft etc.) sollen standartmäßig in jedem Charakterbogen vorhanden sein? Nach welchem Prinzip dürfen charakterspezifisch Talente hinzugefügt werden (z.B. 1 pro Rubrik oder insgesamt 3,4,5...)?
-  - Talente stehen fest, keine spezifischen möglich
-- Wie grob oder fein sollen menschliche Talente definiert sein? z.B. grob: "Wissen" als Wert für alle Wissenstalente - fein: "Astrologie" als Wert innerhalb der Kategorie Wissen
+- Welche menschlichen Talente sollen standardmäßig in jedem Charakterbogen vorhanden sein?
   - Stärke
   - Gewandheit
+  - Konstitution
   - waffenloser Kampf
   - Gadgetnutzung
   - Quirk
   - Wahrnehmung
   - Heimlichkeit
   - Wissen
-  - Improvisation (?)
-  - z.B. Willenskraft errechnet sich aus anderen Talenten (?)
+  - Improvisation
   - Routineproben situationsabhängig möglich in Quirk und Gadgetnutzung
 
 ## Gameplay
@@ -49,10 +47,11 @@
   - 30 Ausdauer
   - Ausdauer errechnet sich zu Teilen aus Quirk-Grundstufe
   - unter 0 Ausdauer startet Drawback
+  - Drawback-Cap bei -20 Ausdauer
   - Drawback-Effekte sind quirkspezifisch
-- Kosten von Quirk-Fähigkeiten - auch im Bezug auf das Würfelergebnis
-  - Kosten müssen nach eigenem Ermessen sinnvoll bepreist werden und werden später gebalanced
-- Schaden von Quirk-Fähigkeiten; Zustände/Zusatzeffekte
+- Kosten von Quirk-Fähigkeiten
+  - Kosten müssen nach eigenem Ermessen sinnvoll bepreist werden, siehe Schaden
+- Schaden von Quirk-Fähigkeiten
   - Schadenswerte sind fix und sollten nach eigenem Ermessen festgelegt werden, der Dummygegner hierfür hat 50LP
   - Startwerte
     - Schaden / Ausdauer verhält sich bei Spontanfertigkeiten 1/1 (10 Schaden / 10 Ausdauer)
@@ -61,18 +60,18 @@
     - aufrecht gehaltene Fähigkeiten verhalten sich 1,2/1 (12 Schaden / 10 Ausdauer)
     - Fähigkeiten mit fixer Castzeit, die stattdessen spontan gewirkt werden sollen, verhalten sich 1,5/2 (7,5 Schaden / 10 Ausdauer)
     - Schaden über Zeit verursacht 10 Schaden geteilt durch die Dauer in Kampfrunden (2 Schaden / 5 Kampfrunden)
-- Werte für Ausweichen und Parade
+- Werte für Verteidigung und Quirk-Verteidigung? (Selbstverteidigung durch blocken oder ausweichen ohne/mit Quirk)
   - errechnen sich aus anderen Talenten (?)
 - Soll es einen Widerstandswert gegenüber mentalen Quirk-Fähigkeiten geben?
   - vorerst nein
 - Nutzen wir einen Geschwindigkeits-Wert?
-  - errechnet sich aus anderen Talenten (?)
+  - errechnet sich aus anderen Talenten, 0.5 Geschicklichkeit
 - Mit welchem Würfel würfeln wir die Initiative?
   - Gewandheitswurf
 - Benutzen wir Schicksalspunkte? Wie viele?
   - ja, 1 Schip
   - Wurf gelingt automatisch
-- Da wir AP getrennt für menschliche Talente und Quirk-Fähigkeiten erhalten wollen - welche Relation benutzen wir hier? z.B. 1 zu 1 oder 2 zu 1
+- Da wir AP getrennt für menschliche Talente und Quirk-Fähigkeiten erhalten wollen - welche Relation benutzen wir hier?
   - vorerst 1:1, Quirk-Fähigkeiten haben u.a. höhere Kosten als 1 AP
 - Zustände?
   - Orientierungslosigkeit (pro Runde)
