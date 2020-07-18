@@ -35,6 +35,7 @@
   - Wahrnehmung
   - Heimlichkeit
   - Wissen
+  - Gesellschaft
   - Improvisation
   - Routineproben situationsabhängig möglich in Quirk und Gadgetnutzung
 
