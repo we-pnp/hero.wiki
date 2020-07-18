@@ -27,7 +27,7 @@
   - Inventarliste als Zusatz ab zweiter Seite, Informationen über Funktionen nur bei Bedarf in Stichpunkten
 - Welche menschlichen Talente sollen standardmäßig in jedem Charakterbogen vorhanden sein?
   - Stärke
-  - Gewandheit
+  - Gewandtheit
   - Konstitution
   - waffenloser Kampf
   - Gadgetnutzung
