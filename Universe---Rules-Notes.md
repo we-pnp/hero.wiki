@@ -3,7 +3,8 @@
 - Quirks dürfen als Selbstverteidigung im Notfall benutzt werden.
 - Support Kompanien müssen eine Lizenz haben um Hero-Ausrüstung herzustellen oder zu warten/reparieren und auch nur diese Kompanien dürfen dies tun.
 - Soziale-Regeln wenn ihr aus Japan kommt : Kein Händeschütteln / Kein Taschentuch benutzen ...
-- 
+- Die Qruik Singularität ist eine weit verbreitete Theorie die besagt das Quirks mit jeder Generation anfangen immer komplexer und stärker zu werden bis 
+  zu einem Punkt an dem man nicht mehr in der Lage ist sie zu kontrollieren.
 - 
 - 
 - 
