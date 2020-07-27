@@ -61,7 +61,7 @@
     - aufrecht gehaltene Fähigkeiten verhalten sich 1,2/1 (12 Schaden / 10 Ausdauer)
     - Fähigkeiten mit fixer Castzeit, die stattdessen spontan gewirkt werden sollen, verhalten sich 1,5/2 (7,5 Schaden / 10 Ausdauer)
     - Schaden über Zeit verursacht 10 Schaden geteilt durch die Dauer in Kampfrunden (2 Schaden / 5 Kampfrunden)
-    - AE teilt sich zu gleichen Teilen auf die getroffenen Gegner auf
+    - AE teilt sich zu gleichen Teilen auf die getroffenen Gegner auf, maximale Anzahl an getroffenen Zielen ist 1 Gegner pro Schadenspunkt
 - Werte für Verteidigung und Quirk-Verteidigung? (Selbstverteidigung durch blocken oder ausweichen ohne/mit Quirk)
   - errechnen sich aus anderen Talenten (?)
 - Soll es einen Widerstandswert gegenüber mentalen Quirk-Fähigkeiten geben?
