@@ -5,16 +5,6 @@
 - Soziale-Regeln wenn ihr aus Japan kommt : Kein Händeschütteln / Kein Taschentuch benutzen ...
 - Die Quirk Singularität ist eine weit verbreitete Theorie die besagt das Quirks mit jeder Generation anfangen immer komplexer und stärker zu werden bis 
   zu einem Punkt an dem man nicht mehr in der Lage ist sie zu kontrollieren.
-- 
-- 
-- 
-
-
-
-
-
-
-
 
  *Bei der Benennung und Feststellung der Quirk ist es möglich das Quirks falsch interpretiert werden und später nochmal nach korrigiert werden können.
 
