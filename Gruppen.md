@@ -2,7 +2,7 @@
 Gruppe 1 | Gruppe 2 | Gruppe 3 | Gruppe 4 | Gruppe 5
 -------- | -------- | -------- | -------- | --------
 [Sasaki (Pflanzen?)](https://github.com/we-pnp/hero/wiki/Sasaki) | [Orpheus (Musik?)](https://github.com/we-pnp/hero/wiki/Orpheus) | [Mayoi (Portale)](https://github.com/we-pnp/hero/wiki/Mayoi) | [Rei (?)](https://github.com/we-pnp/hero/wiki/Rei) | [Tom](https://github.com/we-pnp/hero/wiki/Tom)
-[Yomi (?)](https://github.com/we-pnp/hero/wiki/Yomi) | [Yukine (?)](https://github.com/we-pnp/hero/wiki/Yukine) | [Sunako (Sand)](https://github.com/we-pnp/hero/wiki/Sunako) | [Miki (Schwerkraft?)](https://github.com/we-pnp/hero/wiki/Miki) | [Hikaru](https://github.com/we-pnp/hero/wiki/Hikaru)
+[Yomi (Metall?)](https://github.com/we-pnp/hero/wiki/Yomi) | [Yukine (?)](https://github.com/we-pnp/hero/wiki/Yukine) | [Sunako (Sand)](https://github.com/we-pnp/hero/wiki/Sunako) | [Miki (Schwerkraft?)](https://github.com/we-pnp/hero/wiki/Miki) | [Hikaru](https://github.com/we-pnp/hero/wiki/Hikaru)
 [Emiko (Solar?)](https://github.com/we-pnp/hero/wiki/Emiko) | [Keji (Drache?)](https://github.com/we-pnp/hero/wiki/Keji) | [Shizuka (?)](https://github.com/we-pnp/hero/wiki/Shizuka) | [Biribiri (schnell)](https://github.com/we-pnp/hero/wiki/Yoko) | [Hitori](https://github.com/we-pnp/hero/wiki/Hitori)
 [Yamachi (?)](https://github.com/we-pnp/hero/wiki/Yamachi) | [Spielzeugmann (Spielzeugmann?)](https://github.com/we-pnp/hero/wiki/?) |  [Sayaka (Mond?)](https://github.com/we-pnp/hero/wiki/Sayaka) | [Irumi (?)](https://github.com/we-pnp/hero/wiki/Irumi) | [Kyori](https://github.com/we-pnp/hero/wiki/Kyori)
 
